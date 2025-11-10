@@ -1,1 +1,1 @@
-# S-ndr-ziss-
+# S-ndy
